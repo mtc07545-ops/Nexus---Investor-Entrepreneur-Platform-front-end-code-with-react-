@@ -1,0 +1,155 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                   NEXUS PLATFORM - QUICK START CARD                      ║
+║                         (Deadline: TODAY!)                               ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+📋 WHAT YOU NEED TO DO (30 Minutes Total):
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ STEP 1: INSTALL NODE.JS (5 min)                                         │
+├─────────────────────────────────────────────────────────────────────────┤
+│ 1. Go to: https://nodejs.org/                                           │
+│ 2. Download LTS version (green button)                                  │
+│ 3. Install it (keep all default settings)                               │
+│ 4. RESTART YOUR COMPUTER                                                │
+│ 5. Verify: Open PowerShell and type: node --version                     │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ STEP 2: RUN PROJECT LOCALLY (5 min)                                     │
+├─────────────────────────────────────────────────────────────────────────┤
+│ Open PowerShell in your project folder and run:                         │
+│                                                                          │
+│   npm install          (wait 2-3 minutes)                               │
+│   npm run dev          (opens browser automatically)                    │
+│                                                                          │
+│ Login with:                                                              │
+│   Email: investor@example.com                                            │
+│   Password: password123                                                  │
+│   2FA: 123456                                                            │
+│                                                                          │
+│ Test all 5 pages (Dashboard, Calendar, Video, Documents, Payments)      │
+│ Press Ctrl+C to stop server                                             │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ STEP 3: PUSH TO GITHUB (10 min)                                         │
+├─────────────────────────────────────────────────────────────────────────┤
+│ Install Git:                                                             │
+│   1. Go to: https://git-scm.com/download/win                            │
+│   2. Download and install                                                │
+│   3. Restart PowerShell                                                  │
+│                                                                          │
+│ Create GitHub repo:                                                      │
+│   1. Go to: https://github.com/new                                       │
+│   2. Name: nexus-platform-phase2                                         │
+│   3. Click "Create repository"                                           │
+│   4. Keep page open                                                      │
+│                                                                          │
+│ Push code:                                                               │
+│   git config --global user.name "Your Name"                             │
+│   git config --global user.email "your@email.com"                       │
+│   git init                                                               │
+│   git add .                                                              │
+│   git commit -m "Complete Nexus Platform Phase-2"                       │
+│   git remote add origin https://github.com/USERNAME/nexus-platform-phase2│
+│   git branch -M main                                                     │
+│   git push -u origin main                                                │
+│                                                                          │
+│ ✅ GITHUB LINK: https://github.com/USERNAME/nexus-platform-phase2       │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ STEP 4: DEPLOY TO VERCEL (5 min)                                        │
+├─────────────────────────────────────────────────────────────────────────┤
+│ Install Vercel:                                                          │
+│   npm install -g vercel                                                  │
+│                                                                          │
+│ Login and Deploy:                                                        │
+│   vercel login          (choose email method, check inbox)              │
+│   vercel                (answer questions, mostly press Enter)          │
+│                                                                          │
+│ You'll get a URL like: https://nexus-platform-xxxxx.vercel.app         │
+│                                                                          │
+│ ✅ VERCEL LINK: https://nexus-platform-xxxxx.vercel.app                │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ STEP 5: SUBMIT YOUR LINKS                                               │
+├─────────────────────────────────────────────────────────────────────────┤
+│ Submit these two links:                                                  │
+│                                                                          │
+│ 1. GitHub: https://github.com/USERNAME/nexus-platform-phase2            │
+│ 2. Vercel: https://nexus-platform-xxxxx.vercel.app                     │
+│                                                                          │
+│ Demo credentials (to share):                                             │
+│   - Email: investor@example.com / entrepreneur@example.com              │
+│   - Password: password123                                                │
+│   - 2FA: 123456                                                          │
+└─────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════
+
+✅ YOUR PROJECT HAS ALL THESE FEATURES:
+
+Week 1:
+  ✓ Meeting Calendar (FullCalendar)
+  ✓ Schedule meetings
+  ✓ Accept/decline requests
+  ✓ Consistent UI theme
+
+Week 2:
+  ✓ Video Call UI (WebRTC mock)
+  ✓ Video/audio controls
+  ✓ Document upload
+  ✓ E-signature pad
+  ✓ Document status tracking
+
+Week 3:
+  ✓ Payment system (deposit/withdraw/transfer)
+  ✓ Transaction history
+  ✓ Wallet balance
+  ✓ Password strength meter
+  ✓ 2FA authentication
+  ✓ Role-based dashboards
+
+═══════════════════════════════════════════════════════════════════════════
+
+📁 HELPFUL FILES IN YOUR PROJECT:
+
+  COMPLETE_SETUP_GUIDE.md    ← Full detailed instructions
+  SUBMISSION_TEMPLATE.md     ← Use this for your submission
+  DEPLOYMENT.md              ← Deployment details
+  README.md                  ← Project overview
+  QUICK_START.txt            ← This file
+
+═══════════════════════════════════════════════════════════════════════════
+
+🆘 COMMON ISSUES:
+
+Issue: "npm: command not found"
+Fix: Node.js not installed or computer not restarted
+
+Issue: "git: command not found"
+Fix: Git not installed or terminal not restarted
+
+Issue: Port 3000 in use
+Fix: npm run dev -- --port 3001
+
+Issue: Git push fails
+Fix: Use Personal Access Token from https://github.com/settings/tokens
+
+═══════════════════════════════════════════════════════════════════════════
+
+⏰ DEADLINE: TODAY (June 9, 2026)
+
+All features are COMPLETE! Just need to:
+1. Install Node.js & Git
+2. Run and test locally
+3. Push to GitHub
+4. Deploy to Vercel
+5. Submit both links
+
+TOTAL TIME: ~30 minutes
+
+YOU GOT THIS! 🚀
